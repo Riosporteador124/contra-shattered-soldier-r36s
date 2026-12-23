@@ -2,7 +2,11 @@
 
 ![DANI Shattered Steel · R36S Port](contra.webp)
 
-**[Descargar Contra Shattered Soldier · 12,1 MiB](contra-shattered-soldier-r36s.zip?raw=true)**
+**[Descargar Contra Shattered Soldier · 12,1 MiB](https://github.com/Riosporteador124/contra-shattered-soldier-r36s/releases/download/r36s-2026-12-23/contra-shattered-soldier-r36s.zip)**
+
+> **Necesitas tu propia copia original de Contra Shattered Soldier para PS2.** Coloca la ISO de tu copia en `ports/contrashatteredsoldier/gamedata/`. El juego y la ISO no están incluidos.
+
+[Ver el lanzamiento en GitHub Releases](https://github.com/Riosporteador124/contra-shattered-soldier-r36s/releases/tag/r36s-2026-12-23)
 
 ## Rendimiento en R36S
 
@@ -16,11 +20,11 @@
 
 Esta revisión corrige el arranque y la música PAL. Si ya tienes un archivo `disc.pal` preparado, puedes conservarlo. El lanzador le da prioridad. Para usar la ISO, deja solo la ISO en esa carpeta. No la renombres a `disc.pal`.
 
-Adaptador de PS2 por Dani para Linux ARM64 con SDL2 y OpenGL ES. Necesitas tu propia ISO compatible. El ZIP no incluye la ISO ni un conversor.
+Adaptador de PS2 por Dani para Linux ARM64 con SDL2 y OpenGL ES. El lanzador verifica la ISO directamente, sin conversión.
 
 ## Cómo instalar Contra Shattered Soldier en R36S
 
-1. Descarga [contra-shattered-soldier-r36s.zip](contra-shattered-soldier-r36s.zip?raw=true) y extrae su contenido en la carpeta `ports` de tu microSD. Usa la carpeta donde ya tienes tus otros ports.
+1. Descarga [contra-shattered-soldier-r36s.zip](https://github.com/Riosporteador124/contra-shattered-soldier-r36s/releases/download/r36s-2026-12-23/contra-shattered-soldier-r36s.zip) y extrae su contenido en la carpeta `ports` de tu microSD. Usa la carpeta donde ya tienes tus otros ports.
 2. Comprueba que `Contra Shattered Soldier.sh` y la carpeta `contrashatteredsoldier/` estén directamente dentro de `ports/`. Si al descomprimir se creó una carpeta adicional, mueve ambos elementos un nivel arriba.
 3. Copia **una sola ISO** de la edición `SLES_512.84` en `ports/contrashatteredsoldier/gamedata/`. Usa la ISO europea PAL. El archivo supera los 4 GiB y no cabe en FAT32. Si usas la ISO, retira cualquier archivo `disc.pal` de esa carpeta y guárdalo aparte.
 4. Expulsa la microSD de forma segura, colócala en la consola apagada y enciéndela.
@@ -63,6 +67,6 @@ Antes de actualizar, guarda una copia de la carpeta `state/` del juego. Las part
 
 ## Si el juego no arranca
 
-Consulta `logs/ports.log` dentro de la carpeta del juego. Comprueba el tamaño y el SHA-256 de la ISO con `VERSION REQUERIDA.txt`. Para comprobar el ZIP descargado, usa [SHA256SUMS.txt](SHA256SUMS.txt).
+Consulta `logs/ports.log` dentro de la carpeta del juego. Comprueba el tamaño y el SHA-256 de la ISO con `VERSION REQUERIDA.txt`. Para comprobar el ZIP descargado, usa [SHA256SUMS.txt](https://github.com/Riosporteador124/contra-shattered-soldier-r36s/releases/download/r36s-2026-12-23/SHA256SUMS.txt).
 
 Los créditos y avisos de terceros se encuentran en `compat/THIRD_PARTY.md`, `compat/COPYING.txt` y `compat/PS2-RUNTIME-LICENSE.txt` dentro del paquete.
