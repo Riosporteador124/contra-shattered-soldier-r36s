@@ -6,7 +6,7 @@
 
 ## Rendimiento en R36S
 
-**50 FPS estables** en la edición PAL, según las pruebas de Dani en dArkOSClone, dArkOSEN, dArkOSRE y ArkOSClone. Pulsa **R3** durante la partida para ver el contador.
+**50 FPS estables** en R36S según las pruebas de Dani en dArkOSClone, dArkOSEN, dArkOSRE y ArkOSClone.
 
 ## ISO necesaria
 
@@ -35,11 +35,29 @@ ports/contrashatteredsoldier/gamedata/contrashatteredsoldier.iso
 
 El nombre de la ISO es solo un ejemplo. Conserva el resto de los archivos extraídos del ZIP.
 
-## Controles y partidas
+## Controles de Contra Shattered Soldier
+
+### Atajos en R36S
 
 - **Cruceta o stick izquierdo** para moverte.
 - **R3** para mostrar u ocultar los FPS.
 - **Select + Start** para salir.
+
+### Acciones del juego
+
+Los símbolos corresponden al [mando original de PS2](https://voperri.weebly.com/contra-shattered-soldier-wiki.html). La asignación de los botones A, B, X e Y de la R36S puede variar según el perfil de controles.
+
+| Botón PS2 | Acción |
+| --- | --- |
+| □ | Disparar |
+| × | Saltar |
+| ○ | Cargar el disparo |
+| L1 / R1 | Cambiar de arma |
+| L2 | Fijar la dirección de disparo mientras te mueves |
+| R2 | Apuntar sin desplazarte |
+| Start | Pausar |
+
+## Partidas guardadas
 
 Antes de actualizar, guarda una copia de la carpeta `state/` del juego. Las partidas se almacenan en `state/contra.ps2`.
 
