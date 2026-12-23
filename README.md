@@ -4,6 +4,12 @@
 
 **[Descargar Contra Shattered Soldier · 12,1 MiB](contra-shattered-soldier-r36s.zip?raw=true)**
 
+## Rendimiento en R36S
+
+**50 FPS estables** en la edición PAL, según las pruebas de Dani en dArkOSClone, dArkOSEN, dArkOSRE y ArkOSClone. Pulsa **R3** durante la partida para ver el contador.
+
+## ISO necesaria
+
 | Edición | Tamaño exacto de la ISO | Carpeta de destino |
 | --- | ---: | --- |
 | Europa PAL · `SLES_512.84` | 4 698 669 056 bytes | `contrashatteredsoldier/gamedata/` |
@@ -12,11 +18,22 @@ Esta revisión corrige el arranque y la música PAL. Si ya tienes un archivo `di
 
 Adaptador de PS2 por Dani para Linux ARM64 con SDL2 y OpenGL ES. Necesitas tu propia ISO compatible. El ZIP no incluye la ISO ni un conversor.
 
-## Instalación desde cero
+## Cómo instalar Contra Shattered Soldier en R36S
 
-1. Descarga el ZIP del adaptador y extráelo en la carpeta de **Ports** de la consola. El archivo `.sh` y la carpeta del juego deben quedar juntos.
-2. Copia una sola ISO compatible en la carpeta indicada arriba. Para Contra, usa un sistema de archivos que admita archivos de más de 4 GiB. La ISO PAL supera el límite de FAT32.
-3. Abre el juego desde **Ports**. Espera a que termine la verificación automática del primer arranque.
+1. Descarga [contra-shattered-soldier-r36s.zip](contra-shattered-soldier-r36s.zip?raw=true) y extrae su contenido en la carpeta `ports` de tu microSD. Usa la carpeta donde ya tienes tus otros ports.
+2. Comprueba que `Contra Shattered Soldier.sh` y la carpeta `contrashatteredsoldier/` estén directamente dentro de `ports/`. Si al descomprimir se creó una carpeta adicional, mueve ambos elementos un nivel arriba.
+3. Copia **una sola ISO** de la edición `SLES_512.84` en `ports/contrashatteredsoldier/gamedata/`. Usa la ISO europea PAL. El archivo supera los 4 GiB y no cabe en FAT32. Si usas la ISO, retira cualquier archivo `disc.pal` de esa carpeta y guárdalo aparte.
+4. Expulsa la microSD de forma segura, colócala en la consola apagada y enciéndela.
+5. Entra en **Ports → Contra Shattered Soldier**. Espera a que el lanzador verifique la ISO. El juego se inicia directamente, sin conversión.
+
+### Ejemplo de ubicación de los archivos
+
+```text
+ports/Contra Shattered Soldier.sh
+ports/contrashatteredsoldier/gamedata/contrashatteredsoldier.iso
+```
+
+El nombre de la ISO es solo un ejemplo. Conserva el resto de los archivos extraídos del ZIP.
 
 ## Controles y partidas
 
@@ -30,4 +47,4 @@ Antes de actualizar, guarda una copia de la carpeta `state/` del juego. Las part
 
 Consulta `logs/ports.log` dentro de la carpeta del juego. Comprueba el tamaño y el SHA-256 de la ISO con `VERSION REQUERIDA.txt`. Para comprobar el ZIP descargado, usa [SHA256SUMS.txt](SHA256SUMS.txt).
 
-Los créditos y avisos de terceros se encuentran en `compat/THIRD_PARTY.md`, `compat/COPYING.txt` y `compat/PS2-RUNTIME-LICENSE.txt` dentro de el paquete.
+Los créditos y avisos de terceros se encuentran en `compat/THIRD_PARTY.md`, `compat/COPYING.txt` y `compat/PS2-RUNTIME-LICENSE.txt` dentro del paquete.
