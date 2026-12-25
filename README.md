@@ -8,6 +8,17 @@
 
 [Ver el lanzamiento en GitHub Releases](https://github.com/Riosporteador124/contra-shattered-soldier-r36s/releases/tag/r36s-2026-12-23)
 
+## Código del adaptador
+
+[Explorar el código en GitHub](src/) · [Contra Shattered Soldier.sh](src/Contra%20Shattered%20Soldier.sh)
+
+El lanzador verifica la ISO de PS2 y configura el entorno de ejecución. Los scripts de compatibilidad detectan el sistema y seleccionan las bibliotecas.
+
+- [portcompat.sh](src/contrashatteredsoldier/compat/portcompat.sh)
+- [portlibs.sh](src/contrashatteredsoldier/compat/portlibs.sh)
+
+La carpeta `src/` reúne los archivos de código disponibles en el paquete de distribución. Es una publicación parcial. Faltan componentes para recompilar el port completo desde cero. Para jugar, descarga el ZIP de [Releases](https://github.com/Riosporteador124/contra-shattered-soldier-r36s/releases/latest) y usa tu propia copia del juego.
+
 ## Rendimiento en R36S
 
 **50 FPS estables** en R36S según las pruebas de Dani en dArkOSClone, dArkOSEN, dArkOSRE y ArkOSClone.
