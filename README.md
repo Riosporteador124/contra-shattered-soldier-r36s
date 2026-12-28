@@ -1,14 +1,21 @@
-# Contra Shattered Soldier · R36S
+<h1 align="center">Contra Shattered Soldier</h1>
+<p align="center"><strong>Port por Dani · R36S</strong><br>PS2 · 50 FPS</p>
+<p align="center">
+  <a href="https://github.com/Riosporteador124/contra-shattered-soldier-r36s/releases/tag/r36s-2026-12-23"><img src="contra.webp" width="760" alt="DANI Shattered Steel · R36S Port"></a>
+</p>
+<p align="center">
+  <a href="https://github.com/Riosporteador124/contra-shattered-soldier-r36s/releases/download/r36s-2026-12-23/contra-shattered-soldier-r36s.zip"><img src="https://img.shields.io/badge/Descargar_port-ZIP-c81f35?style=for-the-badge" alt="Descargar port en ZIP"></a>
+  <a href="https://riosporteador124.github.io/ports-by-dani/#ports"><img src="https://img.shields.io/badge/Ports_by_Dani-Catálogo-24292f?style=for-the-badge" alt="Catálogo de Ports by Dani"></a>
+</p>
+<p align="center"><a href="#cómo-instalar-contra-shattered-soldier-en-r36s">Instalación</a> · <a href="#controles-de-contra-shattered-soldier">Controles</a> · <a href="#si-el-juego-no-arranca">Ayuda</a> · <a href="https://github.com/Riosporteador124/contra-shattered-soldier-r36s/releases/tag/r36s-2026-12-23">Ver release</a></p>
 
-![DANI Shattered Steel · R36S Port](contra.webp)
+**Sistemas compatibles según Dani** · dArkOSClone · ArkOSClone · dArkOSRE · dArkOSEN · DavOS
 
-**[Descargar Contra Shattered Soldier · 12,1 MiB](https://github.com/Riosporteador124/contra-shattered-soldier-r36s/releases/download/r36s-2026-12-23/contra-shattered-soldier-r36s.zip)**
+ZIP · 12,1 MiB
 
 > **Necesitas tu propia copia original de Contra Shattered Soldier para PS2.** Coloca la ISO de tu copia en `ports/contrashatteredsoldier/gamedata/`. El juego y la ISO no están incluidos.
 
-[Ver el lanzamiento en GitHub Releases](https://github.com/Riosporteador124/contra-shattered-soldier-r36s/releases/tag/r36s-2026-12-23)
-
-## Código del adaptador
+## Código del port
 
 [Explorar el código en GitHub](src/) · [Contra Shattered Soldier.sh](src/Contra%20Shattered%20Soldier.sh)
 
@@ -31,7 +38,7 @@ La carpeta `src/` reúne los archivos de código disponibles en el paquete de di
 
 Esta revisión corrige el arranque y la música PAL. Si ya tienes un archivo `disc.pal` preparado, puedes conservarlo. El lanzador le da prioridad. Para usar la ISO, deja solo la ISO en esa carpeta. No la renombres a `disc.pal`.
 
-Adaptador de PS2 por Dani para Linux ARM64 con SDL2 y OpenGL ES. El lanzador verifica la ISO directamente, sin conversión.
+Port de PS2 por Dani para Linux ARM64 con SDL2 y OpenGL ES. El lanzador verifica la ISO directamente, sin conversión.
 
 ## Cómo instalar Contra Shattered Soldier en R36S
 
@@ -81,3 +88,7 @@ Antes de actualizar, guarda una copia de la carpeta `state/` del juego. Las part
 Consulta `logs/ports.log` dentro de la carpeta del juego. Comprueba el tamaño y el SHA-256 de la ISO con `VERSION REQUERIDA.txt`. Para comprobar el ZIP descargado, usa [SHA256SUMS.txt](https://github.com/Riosporteador124/contra-shattered-soldier-r36s/releases/download/r36s-2026-12-23/SHA256SUMS.txt).
 
 Los créditos y avisos de terceros se encuentran en `compat/THIRD_PARTY.md`, `compat/COPYING.txt` y `compat/PS2-RUNTIME-LICENSE.txt` dentro del paquete.
+
+## Créditos y licencias
+
+Port para Linux ARM por **Dani**. Los derechos del juego y sus recursos corresponden a sus autores. Cada componente de terceros conserva su licencia. Consulta los avisos incluidos en la descarga.
